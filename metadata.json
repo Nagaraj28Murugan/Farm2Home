@@ -1,0 +1,7 @@
+{
+  "name": "Farm2Home ",
+  "description": "A premium, AI-powered fruit and vegetable marketplace offering personalized meal planning, seasonal insights, and real-time price trend analysis.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
